@@ -28,7 +28,8 @@ game/
 └── docs/                 # 文档中心
     ├── CODE_STANDARDS.md     # 代码规范
     ├── AI_CODING_GUIDELINES.md # AI行为规范
-    └── TECH_STACK.md         # 技术栈文档
+    ├── TECH_STACK.md         # 技术栈文档
+    └── GAME_SELECTION_MATRIX.md # 游戏选题矩阵
 ```
 
 ## 🛠️ 技术栈
@@ -43,6 +44,7 @@ game/
 - [代码规范](docs/CODE_STANDARDS.md)
 - [AI行为规范](docs/AI_CODING_GUIDELINES.md)
 - [技术栈文档](docs/TECH_STACK.md)
+- [游戏选题矩阵](docs/GAME_SELECTION_MATRIX.md)
 
 ## 📧 联系方式
 
